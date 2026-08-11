@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 6599,
+    "description": "Premium wireless headphones with noise cancellation and 30-hour battery life.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=200&fit=crop",
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "title": "Smart Fitness Tracker",
+    "category": "Electronics",
+    "price": 4199,
+    "description": "Track your steps, heart rate, and sleep patterns with this sleek fitness band.",
+    "image": "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=300&h=200&fit=crop",
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "title": "Classic Leather Jacket",
+    "category": "Fashion",
+    "price": 10799,
+    "description": "Premium genuine leather jacket with a timeless design and comfortable fit.",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=300&h=200&fit=crop",
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "title": "Stainless Steel Water Bottle",
+    "category": "Home",
+    "price": 2099,
+    "description": "Eco-friendly, double-walled vacuum insulated water bottle.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=300&h=200&fit=crop",
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "title": "Mechanical Gaming Keyboard",
+    "category": "Electronics",
+    "price": 7499,
+    "description": "RGB backlit mechanical keyboard with blue switches for tactile feedback.",
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=300&h=200&fit=crop",
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "title": "Cotton T-Shirt",
+    "category": "Fashion",
+    "price": 1699,
+    "description": "100% organic cotton t-shirt with a comfortable fit and minimalist design.",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=200&fit=crop",
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "title": "Ceramic Coffee Mug",
+    "category": "Home",
+    "price": 1249,
+    "description": "Handcrafted ceramic coffee mug with a unique glazed finish.",
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=300&h=200&fit=crop",
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "title": "Wireless Charging Pad",
+    "category": "Electronics",
+    "price": 2899,
+    "description": "Fast wireless charging compatible with all Qi-enabled devices.",
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=300&h=200&fit=crop",
+    "rating": 4.1,
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "title": "Sunglasses",
+    "category": "Fashion",
+    "price": 4999,
+    "description": "Polarized sunglasses with UV400 protection and a stylish frame.",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=300&h=200&fit=crop",
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 10,
+    "title": "Bookshelf Organizer",
+    "category": "Home",
+    "price": 3299,
+    "description": "Modern bookshelf with adjustable shelves and a sturdy design.",
+    "image": "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?w=300&h=200&fit=crop",
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 11,
+    "title": "Smart Speaker",
+    "category": "Electronics",
+    "price": 4999,
+    "description": "Voice-activated smart speaker with premium sound quality.",
+    "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=300&h=200&fit=crop",
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "id": 12,
+    "title": "Backpack",
+    "category": "Fashion",
+    "price": 3699,
+    "description": "Durable backpack with multiple compartments and padded straps.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=200&fit=crop",
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 13,
+    "title": "Plant Pot",
+    "category": "Home",
+    "price": 1649,
+    "description": "Modern ceramic plant pot with a minimalist design.",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=300&h=200&fit=crop",
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 14,
+    "title": "USB-C Hub",
+    "category": "Electronics",
+    "price": 3699,
+    "description": "7-in-1 USB-C hub with HDMI, USB-A, SD card reader, and Ethernet.",
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=300&h=200&fit=crop",
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 15,
+    "title": "Wrist Watch",
+    "category": "Fashion",
+    "price": 12499,
+    "description": "Analog wrist watch with a stainless steel band and classic design.",
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=300&h=200&fit=crop",
+    "rating": 4.9,
+    "inStock": true
+  }
+]

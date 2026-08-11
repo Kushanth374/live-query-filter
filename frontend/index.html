@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔍 Live Query Filter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <span>🔍</span>
+                    <h1>Live<span>Filter</span></h1>
+                </div>
+                <div class="header-stats">
+                    <span id="totalItems">0 items</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Filter Section -->
+            <section class="filter-section">
+                <div class="filter-card">
+                    <!-- Search Bar -->
+                    <div class="search-group">
+                        <div class="search-box">
+                            <span class="search-icon">🔍</span>
+                            <input 
+                                type="text" 
+                                id="searchInput" 
+                                placeholder="Search products..."
+                                class="search-input"
+                            >
+                            <button id="clearSearch" class="clear-btn" style="display:none;">✕</button>
+                        </div>
+                    </div>
+
+                    <!-- Category Filters -->
+                    <div class="category-group">
+                        <span class="filter-label">Categories:</span>
+                        <div id="categoryFilters" class="category-chips">
+                            <!-- Categories will be rendered here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section">
+                <div class="results-header">
+                    <h2>📦 Products</h2>
+                    <div class="results-actions">
+                        <span id="resultsCount" class="results-count">Showing 0 results</span>
+                        <select id="limitSelect" class="limit-select">
+                            <option value="6">Show 6</option>
+                            <option value="12" selected>Show 12</option>
+                            <option value="24">Show 24</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div id="productGrid" class="product-grid">
+                    <div class="loading">Loading products...</div>
+                </div>
+
+                <!-- Pagination -->
+                <div id="pagination" class="pagination">
+                    <!-- Pagination buttons will be rendered here -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <span>🔍 Live Query Filter System</span>
+            <span>Debounced Search · Multi-Category · Pagination</span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
